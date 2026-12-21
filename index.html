@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solar Secure Solutions Ltd | Internship Details</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #263445;
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.09);
+    position: relative;
+}
+
+/* Company Header */
+
+.header {
+    background: linear-gradient(135deg, #102b50, #1d4e80);
+    color: white;
+    padding: 28px 32px;
+}
+
+.company {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: white;
+    color: #15365d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.company h2 {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.company p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 3px;
+    opacity: .8;
+}
+
+.header-content {
+    margin-top: 38px;
+}
+
+.header-content h1 {
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.header-content p {
+    font-size: 14px;
+    color: #d8e6f5;
+}
+
+/* Main Content */
+
+.content {
+    padding: 32px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Watermark */
+
+.watermark {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-25deg);
+    font-size: 145px;
+    font-weight: 900;
+    color: rgba(20, 65, 110, 0.035);
+    pointer-events: none;
+    z-index: 0;
+    letter-spacing: 8px;
+}
+
+.details {
+    position: relative;
+    z-index: 1;
+}
+
+/* Intern Profile */
+
+.profile {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.avatar {
+    width: 76px;
+    height: 76px;
+    margin: auto;
+    border-radius: 50%;
+    background: #e7eff9;
+    color: #204e7c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 13px;
+}
+
+.profile h2 {
+    font-size: 23px;
+    color: #183b60;
+}
+
+.profile span {
+    display: inline-block;
+    margin-top: 7px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #64748b;
+    font-weight: 700;
+}
+
+/* Information */
+
+.section-title {
+    margin: 25px 0 18px;
+    color: #173b60;
+    font-size: 17px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.info-box {
+    padding: 16px;
+    border: 1px solid #e6edf5;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+.info-box label {
+    display: block;
+    font-size: 11px;
+    color: #7b899b;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+}
+
+.info-box strong {
+    font-size: 14px;
+    color: #263e5a;
+}
+
+/* Description */
+
+.description {
+    background: #f1f6fc;
+    border-left: 4px solid #285b8e;
+    padding: 17px;
+    margin-top: 25px;
+    border-radius: 5px;
+}
+
+.description h3 {
+    color: #1b4269;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.description p {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+.footer {
+    background: #f8fafc;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #e9eef4;
+}
+
+.footer p {
+    font-size: 11px;
+    color: #8491a2;
+    letter-spacing: .5px;
+}
+
+.footer .company-name {
+    color: #234e78;
+    font-weight: 700;
+    margin-top: 6px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 480px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .header {
+        padding: 23px;
+    }
+
+    .header-content h1 {
+        font-size: 25px;
+    }
+
+    .content {
+        padding: 23px 18px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 11px;
+    }
+
+    .watermark {
+        font-size: 100px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <div class="company">
+
+            <div class="logo">A</div>
+
+            <div>
+                <h2>ABC</h2>
+                <p>CORPORATE SERVICES</p>
+            </div>
+
+        </div>
+
+        <div class="header-content">
+            <h1>Internship Details</h1>
+            <p>Internship Information & Participation Record</p>
+        </div>
+
+    </header>
+
+
+    <main class="content">
+
+        <div class="watermark">ABC</div>
+
+        <div class="details">
+
+            <div class="profile">
+
+                <div class="avatar">AS</div>
+
+                <h2>Aadrika Sharma</h2>
+
+                <span>INTERN</span>
+
+            </div>
+
+
+            <h3 class="section-title">
+                Internship Information
+            </h3>
+
+
+            <div class="info-grid">
+
+                <div class="info-box">
+                    <label>Company Name</label>
+                    <strong>ABC</strong>
+                </div>
+
+                <div class="info-box">
+                    <label>Intern Name</label>
+                    <strong>Aadrika Sharma</strong>
+                </div>
+
+                <div class="info-box">
+                    <label>Internship Domain</label>
+                    <strong>Content Writing</strong>
+                </div>
+
+                <div class="info-box">
+                    <label>Duration</label>
+                    <strong>30 Days</strong>
+                </div>
+
+                <div class="info-box">
+                    <label>Start Date</label>
+                    <strong>17 November</strong>
+                </div>
+
+                <div class="info-box">
+                    <label>End Date</label>
+                    <strong>16 December</strong>
+                </div>
+
+            </div>
+
+
+            <div class="description">
+
+                <h3>About This Record</h3>
+
+                <p>
+                    This webpage presents the internship
+                    information provided for Aadrika Sharma
+                    under the Content Writing domain at ABC.
+                    The displayed dates represent the
+                    stated internship period.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p>INTERNSHIP INFORMATION PAGE</p>
+
+        <p class="company-name">
+            Solar Secure Solutions Pvt Ltd
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
